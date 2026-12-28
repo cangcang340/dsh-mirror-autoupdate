@@ -1,0 +1,1680 @@
+{
+  "source": "https://mirrorchyan.com/zh/projects?source=maaplus-download",
+  "capturedAt": "2026-12-28T11:05:40.411Z",
+  "projects": [
+    {
+      "rid": "MAA",
+      "name": "MAA",
+      "desc": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
+      "url": "https://maa.plus/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "beta-windows-x64",
+        "beta-windows-arm64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "MAA-Meow/stable-android-any",
+        "MAA-Meow/beta-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "March7thAssistant",
+      "name": "三月七小助手",
+      "desc": "日常交给三月七，开拓留给你。《崩坏：星穹铁道》开源自动化助手。",
+      "url": "https://m7a.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-any",
+        "stable-darwin-arm64@macos-arm64",
+        "stable-android-any",
+        "beta-any-any@windows-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaEnd",
+      "name": "MaaEnd",
+      "desc": "✨ MAA 终末地小助手 ✨\n\n绝赞开发中 🎉……",
+      "url": "https://maaend.com/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "MaaEnd_exec/stable-macos-arm64",
+        "MaaEnd_exec/stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64",
+        "MaaEnd_exec/beta-macos-arm64",
+        "MaaEnd_exec/beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "MaaEnd_exec/beta-android-any",
+        "MaaEnd_exec/stable-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "AALC",
+      "name": "AALC",
+      "desc": "AALC，PC端Limbus Company小助手。AALC，Limbus Company Assistant on PC",
+      "url": "https://github.com/KIYI671/AhabAssistantLimbusCompany",
+      "type": "GameTools",
+      "support": [
+        "beta-any-any@windows-x64",
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-manager",
+      "name": "OK脚本管家",
+      "desc": "一键下载运行主流脚本软件, 并支持后台全自动运行, 不抢鼠标键盘",
+      "url": "https://ok-script.com/ok-manager/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ZZZ-OneDragon",
+      "name": "绝区零 一条龙",
+      "desc": "绝区零 一条龙 | 全自动 | 自动闪避 | 自动每日 | 自动空洞 | 支持手柄",
+      "url": "https://one-dragon.com/zzz/zh/home.html",
+      "type": "GameTools",
+      "support": [
+        "stable-any-x64@windows-x64",
+        "stable-any-arm64@windows-arm64",
+        "beta-any-x64@windows-x64",
+        "beta-any-arm64@windows-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaYuan",
+      "name": "MaaYuan",
+      "desc": "代号鸢 / 如鸢 一键长草小助手",
+      "url": "https://maayuan.com/",
+      "type": "GameTools",
+      "support": [
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "azur-promilia-optimizer-cn",
+      "name": "蓝色星原国服优化工具",
+      "desc": "在 Windows 上一键应用性能设置并启动《蓝色星原：旅谣》国服游戏，管理着色器缓存，记录 CPU、内存和显卡占用，方便排查卡顿。",
+      "url": "https://github.com/ExpGiftia/azur-promilia-optimizer-cn",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "beta-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "StrongholdAssistant",
+      "name": "卫戍协议助手",
+      "desc": "《明日方舟》卫戍协议 PC 辅助侧栏：开局识别、阵容规划、盟约追踪、干员图鉴（非官方玩家自制）",
+      "url": "https://github.com/LBEILC/StrongholdAssistant",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "BGI",
+      "name": "BetterGI",
+      "desc": "BetterGI · 更好的原神， 一个基于计算机视觉技术，意图让原神变的更好的项目。",
+      "url": "https://bettergi.com/",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64",
+        "alpha-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "AzurAssistant",
+      "name": "蔚蓝助手",
+      "desc": "基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。",
+      "url": "https://github.com/1848639272/AzurAssistant",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "beta-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "AUTO_MAS",
+      "name": "AUTO-MAS",
+      "desc": "多脚本多配置统一管理与自动化工具 | 轻松管理大量脚本并存储多个用户配置、设计自动化任务流、监看脚本日志，大幅提高自动化代理效率与稳定性！",
+      "url": "https://auto-mas.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaFgo",
+      "name": "MaaFgo",
+      "desc": "基于全新架构的 FGO 自动战斗助手。图像技术 + 模拟控制，解放双手！",
+      "url": "https://github.com/xlxyvergil/MaaFgo",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "MaaFgo_exec/stable-android-arm64",
+        "MaaFgo_exec/stable-android-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "OK-AzurPromilia",
+      "name": "OK-AzurPromilia",
+      "desc": "蓝色星原：旅谣自动化脚本",
+      "url": "https://github.com/longer-sausage/OK-AzurPromilia",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "M9A",
+      "name": "M9A",
+      "desc": "重返未来：1999 小助手",
+      "url": "https://1999.fan/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "M9A_exec/stable-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MFABD2",
+      "name": "MaaBD2",
+      "desc": "棕色尘埃2MFA框架自动化脚本。自动领取日常，拒绝给游戏打工！",
+      "url": "https://github.com/sunyink/MFABD2",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64",
+        "stable-windows-arm64",
+        "beta-windows-arm64",
+        "stable-macos-x64",
+        "beta-macos-x64",
+        "stable-macos-arm64",
+        "beta-macos-arm64",
+        "stable-linux-x64",
+        "beta-linux-x64",
+        "stable-linux-arm64",
+        "beta-linux-arm64",
+        "stable-android-arm64",
+        "beta-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MAA_Punish",
+      "name": "MAA_Punish",
+      "desc": "战双帕弥什每日任务自动化 | Assistant For Punishing Gray Raven",
+      "url": "https://github.com/overflow65537/MAA_Punish",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64",
+        "MAA_Punish_MaaFwApp/stable-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-nte-zip",
+      "name": "异环 ok-nte",
+      "desc": "一款基于图像识别的《异环》自动化工具，支持后台运行。",
+      "url": "https://ok-script.com/ok-nte/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaYYs",
+      "name": "MaaYYs",
+      "desc": "基于 MaaFramework 的痒痒鼠自动化应用，帮助玩家完成日常任务",
+      "url": "https://github.com/TanyaShue/MaaYYs",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "MaaYYs_exec/stable-macos-arm64",
+        "MaaYYs_exec/stable-macos-x64",
+        "stable-linux-x64",
+        "beta-windows-x64",
+        "MaaYYs_exec/beta-macos-arm64",
+        "MaaYYs_exec/beta-macos-x64",
+        "beta-linux-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "IMAO",
+      "name": "IMAO",
+      "desc": "IMao · 鸣潮地图工具。把库街区大地图直接叠在游戏窗口上。",
+      "url": "https://github.com/kahvia-d/IMAO",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaNTE",
+      "name": "MaaNTE",
+      "desc": "😊MAA异环小助手😊",
+      "url": "https://github.com/1bananachicken/MaaNTE",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "beta-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Evo",
+      "name": "Evo",
+      "desc": "轻量开源的《Apex Legends》战绩记录器，自动记录每局名次、击杀、伤害和排位分，展示战绩与段位走势。",
+      "url": "https://evotracker.cn/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-amd64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "AzurPilotLauncher",
+      "name": "AzurPilot",
+      "desc": "碧蓝航线脚本，支持无缝委托科研、全自动大世界。",
+      "url": "https://azurpilot.com/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-win-arm64",
+        "stable-macos-arm64",
+        "stable-linux-x64",
+        "AzurPilotAndroidUpdate/stable-android-arm64",
+        "AzurPilotAndroidUpdate/stable-android-x86_64@android-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "LLC_MOD_Toolbox",
+      "name": "LocalizeLC",
+      "desc": "由 都市零协会汉化组 提供的边狱公司中文本地化自定义语言包 | Limbus Company Chinese L10N custom language pack",
+      "url": "https://www.zeroasso.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaAutoNaruto",
+      "name": "火影忍者手游MAA",
+      "desc": "基于图像识别技术的火影忍者手游自动化工具。",
+      "url": "https://github.com/duorua/narutomobile",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64",
+        "stable-windows-arm64",
+        "beta-windows-arm64",
+        "stable-macos-arm64",
+        "beta-macos-arm64",
+        "stable-macos-x64",
+        "beta-macos-x64",
+        "stable-linux-x64",
+        "beta-linux-x64",
+        "stable-linux-arm64",
+        "beta-linux-arm64",
+        "MaaAutoNaruto-MaaFwApp/stable-android-arm64",
+        "MaaAutoNaruto-MaaFwApp/beta-android-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ReveriePaint",
+      "name": "ReveriePaint",
+      "desc": "基于 Krita 核心引擎的 Android 原生数字绘画应用，专为平板与手写笔优化的专业创作工作流",
+      "url": "https://reveriepaint.lanrhyme.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "E7M",
+      "name": "E7M",
+      "desc": "《第七史诗》开源自动化助手，支持 Windows 模拟器与 Android 免 Root 后台挂机。",
+      "url": "https://github.com/Kirep-06/E7M",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-amd64@windows-x64",
+        "stable-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "PCL2-CE",
+      "name": "PCL-CE",
+      "desc": "PCL 社区版 由社区开发者维护与管理",
+      "url": "https://www.pclc.cc/projects/pcl-ce/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ArkPetsApp",
+      "name": "Ark-Pets",
+      "desc": "Arknights Desktop Pets | 明日方舟桌宠 (ArkPets)",
+      "url": "https://arkpets.harryh.cn/?from=mc",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "LALC",
+      "name": "LALC",
+      "desc": "LALC，PC 端 LimbusCompany 小助手，为美好的游戏体验献上祝福！| A one-click tool for the daily tasks of Limbus Company. Avoid Boredom and Enjoy the Game!!!",
+      "url": "https://github.com/HSLix/LixAssistantLimbusCompany",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaNikki",
+      "name": "MaaNikki",
+      "desc": "《无限暖暖》自动化助手，基于 MaaFramework 与 MXU",
+      "url": "https://github.com/architect9331/MaaNikki",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "prts-stronghold",
+      "name": "PRTS Stronghold · 卫戍协议战术终端",
+      "desc": "明日方舟卫戍协议开源免费，支持禁选跟打、商店描框、实时战报与副屏",
+      "url": "https://github.com/Tenkinoko-Hen/prts-stronghold",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "StarRailAssistant",
+      "name": "SRA",
+      "desc": "崩坏星穹铁道自动化助手，帮你完成从启动到退出的崩铁日常",
+      "url": "https://starrailassistant.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-any",
+        "beta-any-any@windows-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Osmium",
+      "name": "Osmium",
+      "desc": "支持 4K、最高 240FPS、HDR 与 P2P 直连的开源免费低延迟远程桌面协助与游戏串流软件",
+      "url": "https://www.osmiumremote.org",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-win-arm64",
+        "stable-macos-any",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "stable-android-any",
+        "stable-ios-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "hongxue-stronghold-companion",
+      "name": "鸿雪·卫戍助手",
+      "desc": "明日方舟卫戍协议辅助工具，提供干员与装备筛选、阵容规划与追踪、攻略导入及本局信息识别。基于 Moonfair/ASP_Assistant 的独立衍生版本。",
+      "url": "https://github.com/bingyunhe/hongxue-stronghold-companion",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaJR",
+      "name": "MRA",
+      "desc": "《战舰少女R》小助手",
+      "url": "https://github.com/Saratoga-Official/MRA",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-android-any",
+        "beta-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "okgf2",
+      "name": "少前2 ok-gf2",
+      "desc": "Girls' Frontline 2: Exilium Automation Tool 少前2 少女前线2 追放 PC版 一键收菜 自动化脚本",
+      "url": "https://github.com/AliceJump/ok-gf2",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Maa_bbb",
+      "name": "识宝小助手",
+      "desc": "崩坏三自动化小助手，基于MAA黑盒测试框架制作",
+      "url": "https://github.com/miaojiuqing/Maa_bbb",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-kes",
+      "name": "ok-kes",
+      "desc": "ok框架卡厄思梦境自动化工具，包含自动出击模式和自动卡厄思模式功能",
+      "url": "https://ok-script.com/ok-kes/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "OEA",
+      "name": "OEA",
+      "desc": "一键识别终末地档案库，并同步到 OEM（终末地地图集），助力每一个全收集梦想！",
+      "url": "https://oea.biohazard.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Maa_MHXY_MG",
+      "name": "Maa_MHXY_MG",
+      "desc": "梦幻西游手游小助手",
+      "url": "https://github.com/gitlihang/Maa_MHXY_MG",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "stable-android-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "beta-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaLYSK",
+      "name": "MaaLYSK",
+      "desc": "恋与深空 日常/肝活小助手",
+      "url": "https://maalysk.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "stable-android-arm64",
+        "stable-android-x64",
+        "beta-windows-x64",
+        "beta-windows-arm64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "beta-android-arm64",
+        "beta-android-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ArkLights",
+      "name": "明日方舟速通",
+      "desc": "明日方舟速通 —— 安卓端 7×24h 明日方舟全自动托管 APP！",
+      "url": "https://github.com/AegirTech/ArkLights",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Maa-Assistant-Browndust2",
+      "name": "Maa-Assistant-Browndust2",
+      "desc": "棕色尘埃2（Browndust2）PC端日常自动化小助手，基于 MaaFramework + MXU，一键完成日常任务及活动。",
+      "url": "https://github.com/alkaidjin/Maa-Assistant-Browndust2",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaGB",
+      "name": "MaaGumballs",
+      "desc": "基于全新架构的 不思议迷宫 小助手。图像技术 + 模拟控制，解放双手！ 由 MaaFramework 强力驱动！",
+      "url": "https://maagb.xyz/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "foundation-sunshine",
+      "name": "Foundation Sunshine",
+      "desc": "基于 Sunshine 的免费开源远程控制与游戏串流软件，针对 Windows 优化，支持 HDR、虚拟显示器和低延迟硬件编码。",
+      "url": "https://www.alkaidlab.com/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaGF2Exilium",
+      "name": "MaaGF2Exilium",
+      "desc": "少女前线2：追放自动化助手 少前2脚本",
+      "url": "https://github.com/DarkLingYun/MaaGF2Exilium",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MATR",
+      "name": "MATR",
+      "desc": "基于Maaframework的刀剑乱舞自动化助手",
+      "url": "https://github.com/NotZoruak/MATR",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-macos-arm64",
+        "stable-android-arm64",
+        "beta-win-x64",
+        "beta-macos-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "SSAH",
+      "name": "MaaStellaSora",
+      "desc": "星塔助手（MaaStellaSora），提供《星塔旅人》的自动签到、日常清理等功能，由 MaaFramework 强力驱动。",
+      "url": "https://github.com/MaaStellaSora/MaaStellaSora",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "AzurPromiliaCopilot",
+      "name": "蓝色星原 AzurPromiliaCopilot",
+      "desc": "《蓝色星原：旅谣》开源自动化脚本，支持网页云游戏与安卓模拟器，自动完成日常委托、家园种田、奇波捕捉和大世界探索。",
+      "url": "https://apc.moe",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-macos-arm64",
+        "stable-linux-x64",
+        "stable-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MAA-PRTS",
+      "name": "MAA-PRTS",
+      "desc": "明日方舟 MAA 作业控制台：通过森空岛 token 读取练度，自动匹配 prts.plus 作业站，一键写入 MAA 多作业列表。",
+      "url": "https://github.com/OriginiumLab/MAA-PRTS",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaGakumasu",
+      "name": "MaaGakumasu",
+      "desc": "学園アイドルマスター（学マス）（学园偶像大师）小助手",
+      "url": "https://github.com/SuperWaterGod/MaaGakumasu",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MR3A",
+      "name": "MR3A",
+      "desc": "《忍者必须死3》小助手，基于MaaFramework的开发（忍者必须死三 | 忍3 | 忍三脚本）",
+      "url": "https://github.com/originalsage/MR3A",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-end-field",
+      "name": "终末地 ok-ef",
+      "desc": "终末地 End Field Automation 基于ok-script开发的自动化",
+      "url": "https://ok-script.com/ok-end-field/",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Better-HSR-Currency-Wars",
+      "name": "Better HSR-Currency Wars",
+      "desc": "用于《崩坏：星穹铁道》“货币战争”玩法的 OCR 自动化辅助工具。",
+      "url": "https://github.com/439awsl-hue/Better-HSR-Currency-Wars",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaADr",
+      "name": "MaaADr",
+      "desc": "基于全新架构的 龙脉R(AnaDos) 自动清体/兑换小助手。图像技术+模拟控制，解放双手！",
+      "url": "https://github.com/Azureetude/MaaADr",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaPVZ",
+      "name": "MaaPVZ",
+      "desc": "MaaPVZ-基于图像识别技术的植物大战僵尸2自动化工具，带给你妙趣横生的游戏体验！",
+      "url": "https://github.com/Maa-Assistant-PVZ-The-best/MAAPVZ",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-linux-x64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-linux-x64",
+        "MaaPVZ_exec/stable-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Foxo",
+      "name": "Foxo",
+      "desc": "面向《蓝色星原：旅谣》日服的 Windows 实时 OCR 覆盖翻译工具，支持本地日文识别、日中词库与 AI 翻译。",
+      "url": "https://github.com/ExpGiftia/Foxo",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MirrorDungeonOverlay",
+      "name": "镜牢指挥条",
+      "desc": "《边狱巴士》镜牢 15 层攻略助手，提供路线推荐、饰品评级、融合配方和 Boss 攻略，支持游戏悬浮窗。 | Unofficial Limbus Company Mirror Dungeon overlay guide for Windows. Features 15-floor strategies, E.G.O Gift rankings, fusion recipes, and boss tips.",
+      "url": "https://jinglaozh.cn/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "BAAH",
+      "name": "BAAH 爱丽丝助手",
+      "desc": "碧蓝档案日常任务自动化助手，支持国际服、日服、Steam、国服及 B 服。",
+      "url": "https://github.com/BlueArchiveArisHelper/BAAH",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "NTE-Drive-Calc",
+      "name": "异环驱动计算器",
+      "desc": "《异环》驱动计算器，实现全角色空幕轻松养成 Drive Calculater for Neverness to Everness (NTE).",
+      "url": "https://github.com/hxwd94666/NTE-Drive-Calculator",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "floral",
+      "name": "花笺 Floral Notepaper",
+      "desc": "花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览",
+      "url": "https://github.com/Achilng/floral-notepaper",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-sp",
+      "name": "白银之城 ok-sp（Els00Qan）",
+      "desc": "基于窗口识别的《白银之城》Windows 自动化工具，支持日常一条龙、历练、侦探行令、战斗辅助和小游戏。",
+      "url": "https://github.com/Els00Qan/ok-sp",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "yiboTvT_ok-spa",
+      "name": "白银之城 ok-spa（yiboTvT）",
+      "desc": "《白银之城》Windows 桌面自动化助手，支持日常任务、辅助战斗、咖啡工坊和红藤卡牌。",
+      "url": "https://yibotvt.github.io/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Xicheng-Z_ok-sp",
+      "name": "白银之城 ok-sp（Xicheng-Z）",
+      "desc": "基于 ok-script 的《白银之城》非官方纯视觉辅助工具，支持一键日常、小游戏和自动战斗。",
+      "url": "https://github.com/Xicheng-Z/ok-sp",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaSP",
+      "name": "MaaSP",
+      "desc": "基于 MaaFramework 的《白银之城》（Silver Palace）日常自动化小助手",
+      "url": "https://github.com/YXHXianYu/MaaSP",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x86_64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaKes",
+      "name": "Maa_KES",
+      "desc": "卡厄思梦境小助手，基于 MaaFramework开发",
+      "url": "https://github.com/miaojiuqing/Maa_Kes",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-linux-x64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-linux-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MCC_Framework",
+      "name": "MCC_Framework",
+      "desc": "本项目基于 MaaFramework 提供的项目模板进行开发，面向游戏 《交错战线》 的自动化助手（开发中）。",
+      "url": "https://github.com/MAACrossCore/MCC_Framework",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ASU",
+      "name": "模拟宇宙自动化",
+      "desc": "崩坏：星穹铁道 模拟宇宙自动化 （Honkai Star Rail - Auto Simulated Universe）",
+      "url": "https://github.com/CHNZYX/Auto_Simulated_Universe",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MAA_SnowBreak",
+      "name": "MAA_SnowBreak",
+      "desc": "尘白禁区每日任务自动化 | Assistant For Snowbreak: Containment Zone",
+      "url": "https://github.com/overflow65537/MAA_SnowBreak",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "BAAS",
+      "name": "BAAS",
+      "desc": "支持按轴凹总力战, 无缝制造三解, 蔚蓝档案24小时挂机摸头 / 自动凹总力战脚本",
+      "url": "https://baas.kiramei.moe/",
+      "type": "GameTools",
+      "support": [
+        "baas-tauri/stable-win-x64",
+        "baas-tauri/stable-win-arm64",
+        "baas-tauri/stable-macos-x64",
+        "baas-tauri/stable-macos-arm64",
+        "baas-tauri/stable-linux-x64",
+        "baas-tauri/stable-linux-arm64",
+        "baas-tauri/stable-android-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "SkiHide",
+      "name": "SkiHide",
+      "desc": "SkiHide 是一款专为 Windows 设计的桌面窗口管理工具，通过快捷键或鼠标侧键，一键隐藏 / 恢复指定窗口，适合 双屏用户、游戏玩家、演示场景、摸鱼（划掉）高效办公 等使用场景。",
+      "url": "https://skihide.xyz/",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "OnmyojiDesktopAssistant",
+      "name": "OnmyojiDesktopAssistant",
+      "desc": "适配网易阴阳师桌面版的辅助程序",
+      "url": "https://github.com/AquamarineCyan/OnmyojiDesktopAssistant",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaDuDuL",
+      "name": "MaaDuDuL",
+      "desc": "嘟嘟脸恶作剧（Trickcal）自动化小助手，由 MaaFramework 强力驱动！",
+      "url": "https://mddl.codax.site/docs/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "stable-android-any",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "beta-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MMleo",
+      "name": "MMleo",
+      "desc": "基于全新架构的偶像梦幻祭2小助手。图像技术 + 模拟控制，解放双手！ 由 MaaFramework 强力驱动！",
+      "url": "https://github.com/fictionalflaw/MMleo",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MAATree",
+      "name": "MAATree",
+      "desc": "悠久之树小助手 | Assistant For Eternal Tree",
+      "url": "https://github.com/caicai00001/MAATree",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MAAGC",
+      "name": "MaaGC",
+      "desc": "诸神皇冠小助手，一键解放双手，享受推年提升的乐趣，而不是因此被束缚",
+      "url": "https://github.com/KhazixW2/MAAGC",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MBCCtools",
+      "name": "MBCCtools",
+      "desc": "无期迷途(MBCCtools),基于MaaFramework的 无期迷途 小助手。",
+      "url": "https://github.com/quietlysnow/MBCCtools",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ModAVD",
+      "name": "ModAVD（魔改 AVD）",
+      "desc": "给 Windows 上的挂机脚本用的安卓模拟器，基于 AOSP Android Emulator 37.2.10",
+      "url": "https://github.com/ModAVD/ModAVD",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "NovelAIPromptStudio",
+      "name": "NovelAI Prompt Studio",
+      "desc": "从 NovelAI 图片中恢复、整理、翻译并复用 Prompt、生成参数与 Vibe 的本地优先桌面工作台。",
+      "url": "https://github.com/LBEILC/NovelAIPromptStudio",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MET",
+      "name": "MET 悠久之树小助手",
+      "desc": "基于 MaaFramework 的《悠久之树》自动化工具，支持 PC 与模拟器",
+      "url": "https://github.com/Shaw-W/MET",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x86_64@windows-x64",
+        "beta-win-x86_64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MicYou",
+      "name": "MicYou",
+      "desc": "将手机变为电脑麦克风，支持 Android、iOS 和网页连接，适用于 Windows、macOS、Linux。",
+      "url": "https://micyou.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-Onmyoji",
+      "name": "ok-Onmyoji",
+      "desc": "阴阳师(Onmyoji)自动化战斗基于ok-script开发",
+      "url": "https://github.com/YunLiuZ/ok-Onmyoji",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "OneDragon-ScriptChainer",
+      "name": "千机链",
+      "desc": "一条龙 千机链 (简易的脚本链式调用工具)",
+      "url": "https://one-dragon.com/tools/zh/script_chainer.html",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64",
+        "beta-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-yrzx",
+      "name": "异人之下 ok-yrzx",
+      "desc": "基于 ok-script 的《异人之下》PC 端日常自动化助手，支持修身之路、研武之路自动战斗及日常、赛季通行证领奖。Windows 便携版自带 Python 环境，完整解压后双击 ok-yrzx.exe 即可运行。",
+      "url": "https://github.com/huang5-png/ok-yrzx",
+      "type": "GameTools",
+      "support": [
+        "stable-win-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "FFmpegFreeUI",
+      "name": "FFmpegFreeUI",
+      "desc": "3FUI 是 ffmpeg 在 Windows 上的轻度专业交互外壳，收录大量参数，界面美观，交互友好。此项目面向国内使用环境，让普通人也能够轻松压制视频和转换格式。",
+      "url": "https://ffmpegfreeui.top/",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Pane",
+      "name": "Pane",
+      "desc": "Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI",
+      "url": "https://github.com/LBEILC/Pane",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-script-app",
+      "name": "ok-script 按键精灵",
+      "desc": "Python的按键精灵，基于ok-script开发，可用于快速开发并运行各种自动化脚本和项目。",
+      "url": "https://github.com/ok-oldking/ok-script-app",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Maa-HBR",
+      "name": "Maa-HBR",
+      "desc": "heaven burns red 炽焰天穹 自动化脚本",
+      "url": "https://github.com/KarylDAZE/Maa-HBR",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "beta-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "APbetterMap",
+      "name": "蓝原更好的地图 APbetterMap",
+      "desc": "《蓝色星原：旅谣》外置实时大地图，截屏识别小地图定位，显示玩家朝向、轨迹和互动地图点位。",
+      "url": "https://github.com/KaCarl19/APbetterMap",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Polymerium",
+      "name": "Polymerium",
+      "desc": "下一代 Minecraft 实例管理器，以全新思维重新定义游戏管理。",
+      "url": "https://github.com/d3ara1n/Polymerium",
+      "type": "GameTools",
+      "support": [
+        "Polymerium_setup/stable-windows-x64",
+        "Polymerium_setup/stable-linux-x64",
+        "Polymerium_setup/stable-macos-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "Yomori",
+      "name": "Yomori",
+      "desc": "二游脚本统合管理器，统一管理多个 Windows 账户下的每日自动化任务。",
+      "url": "https://github.com/AITNR/Yomori",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "UndertaleModTool-Genouka",
+      "name": "UndertaleModTool（Genouka 分支）",
+      "desc": "Undertale 等 GameMaker 游戏的修改、反编译与资源解包工具。Genouka 非官方分支，支持跨平台图形界面与多语言。",
+      "url": "https://github.com/Genouka/UndertaleModTool",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "UndertaleModToolAvalonia-Genouka/stable-macos-arm64",
+        "UndertaleModToolAvalonia-Genouka/stable-macos-x64",
+        "UndertaleModToolAvalonia-Genouka/stable-linux-x64",
+        "UndertaleModToolAndroid-Genouka/stable-android-arm64",
+        "UndertaleModToolAndroid-Genouka/stable-android-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-kibo",
+      "name": "蓝色星原 ok-kibo",
+      "desc": "《蓝色星原：旅谣》Windows 地图助手，支持实时定位、自动跑图与异色 / 闪光奇波记录。",
+      "url": "https://kacarl19.github.io/ok-kibo/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "SnipGlyph",
+      "name": "SnipGlyph",
+      "desc": "Windows 10/11 截图与桌面效率工具，支持截图标注、离线 OCR、翻译和剪贴板历史。",
+      "url": "https://github.com/Aliothmoon/SnipGlyph",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaStarResonance",
+      "name": "MaaStarResonance",
+      "desc": "基于图像识别的星痕共鸣自动化工具",
+      "url": "https://github.com/AsterleedsGuild0/MaaStarResonance",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaKEDR",
+      "name": "MaaKEDR",
+      "desc": "MaaKEDR 雪松小助手：基于视觉 AI 的「雪松」自动化工具，由 MaaFramework 强力驱动！",
+      "url": "https://github.com/APPLe-DF/MaaKEDR",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "MaaKEDR_exec/stable-android-any",
+        "MaaKEDR_exec/beta-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaResonance",
+      "name": "MaaResonance",
+      "desc": "基于 MaaFramework 全新架构的 雷索纳斯 小助手。图像识别 + 模拟控制，解放双手！",
+      "url": "https://github.com/DaiMao204/MaaResonance",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaNOP",
+      "name": "MaaNOP",
+      "desc": "免费开源的火影忍者 Online 自动化助手，支持独立桌面后台挂机、批量练小号与一键日常。",
+      "url": "https://github.com/ArcherSore/MaaNOP",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x86_64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaShiningNikki",
+      "name": "MaaShiningNikki",
+      "desc": "闪现吧暖暖，一个基于 MaaFramework 的 闪耀暖暖小助手。 通过图像识别、OCR 与模拟控制，把日常重复操作交给自动化流程处理。",
+      "url": "https://github.com/7iko-07/MaaShiningNikki",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaSilverPalace",
+      "name": "MaaSilverPalace",
+      "desc": "《白银之城》开源自动化小助手，基于 MaaFramework 和图像识别，支持一键托管日常、小游戏与战斗。",
+      "url": "https://maasp.arsvine.com/",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x86_64@windows-x64",
+        "stable-macos-aarch64@macos-arm64",
+        "stable-linux-x86_64@linux-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "maa-verge",
+      "name": "Maa Verge",
+      "desc": "基于 MaaCore 的跨平台明日方舟助手，提供独立核心与资源更新及 Agent 开发基础。",
+      "url": "https://github.com/DeathofBrain/maa-verge",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x86_64",
+        "stable-macos-aarch64",
+        "stable-macos-x86_64",
+        "stable-linux-x86_64",
+        "alpha-win-x86_64",
+        "alpha-macos-aarch64",
+        "alpha-macos-x86_64",
+        "alpha-linux-x86_64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ZexBrowse",
+      "name": "Browsia",
+      "desc": "一款基于 GeckoView（Firefox 内核）、Kotlin 和 Jetpack Compose Material 3 的开源 Android 浏览器。",
+      "url": "https://github.com/BaiXiaoTao520/Zevi",
+      "type": "GameTools",
+      "support": [
+        "stable-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MAK",
+      "name": "MAK - 雪松小助手",
+      "desc": "《雪松》小助手！由MaaFramework强力驱动！",
+      "url": "https://hollow-yk.github.io/MaaAssistantKedrgame/",
+      "type": "GameTools",
+      "support": [
+        "MAK-MXU/alpha-win-x86_64@windows-x64",
+        "alpha-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "SLIMEIM_Maa",
+      "name": "SLIMEIM_Maa",
+      "desc": "基于MAA框架制作的魔王与龙的建国谭小助手。图像技术 + 模拟控制，解放双手！ 由 MaaFramework 强力驱动！",
+      "url": "https://github.com/miaojiuqing/SLIMEIM_Maa",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaSH",
+      "name": "MaaSH",
+      "desc": "基于 MaaFramework 的「时空中的绘旅人」日常小助手。",
+      "url": "https://github.com/LiliiPop/MaaSH",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaWoA",
+      "name": "MaaWoA",
+      "desc": "MaaWoA 机场世界小助手：基于图像识别的「World of Airports」自动化工具",
+      "url": "https://github.com/huzesama/MaaWoA",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-windows-arm64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "MaaWoA_exec/stable-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaAshArms",
+      "name": "MaaAshArms",
+      "desc": "基于 MaaFramework 的灰烬战线小助手",
+      "url": "https://github.com/melancholyFishAndWater/MaaAshArms",
+      "type": "GameTools",
+      "support": [
+        "beta-win-x86_64@windows-x64",
+        "beta-macos-aarch64@macos-arm64",
+        "beta-macos-x86_64@macos-x64",
+        "beta-linux-aarch64@linux-arm64",
+        "beta-linux-x86_64@linux-x64",
+        "beta-android-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "ok-etheria",
+      "name": "ok-er - 伊瑟",
+      "desc": "Etheria: Restart Automation 伊瑟一键收菜",
+      "url": "https://github.com/ok-oldking/ok-etheria",
+      "type": "GameTools",
+      "support": [
+        "stable-any-any@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MangaProof",
+      "name": "MangaProof",
+      "desc": "漫画翻译后期的高速 QA / 监制工作台",
+      "url": "https://github.com/gunfub/MangaProof",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "MangaProof_exec/stable-android-arm64",
+        "MangaProof_exec/stable-android-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "HiFine",
+      "name": "HiFine",
+      "desc": "相机一秒能拍十张，看下一张还得先关窗口？😡 气得我拉 AI 写了个看图的。HIF 直接开，方向键翻片，缩略图挑片。MIT 开源，免费。",
+      "url": "https://github.com/MistEO/HiFine",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaCR",
+      "name": "MaaCR",
+      "desc": "皇室战争国服一键长草小助手",
+      "url": "https://github.com/yu-echo/MaaCR",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x86_64@windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "TrustSP",
+      "name": "白银之城 TrustSP",
+      "desc": "《白银之城》桌面自动化工具，提供版本活动自动化、任务调度、地图追踪、伤害统计、抽卡分析等功能。",
+      "url": "https://github.com/TrustNTE/Trust-Silver-Palace",
+      "type": "GameTools",
+      "support": [
+        "stable-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaDxcb3",
+      "name": "MaaDxcb3",
+      "desc": "✨ 基于图像识别的地下城堡3自动化小助手 ✨",
+      "url": "https://github.com/Halo629/MaaDxcb3",
+      "type": "GameTools",
+      "support": [
+        "stable-windows-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaUma-Base",
+      "name": "MaaUma",
+      "desc": "面向《闪耀！优俊少女》国服的 Windows 桌面工具，支持日常任务、常规育成和历战种马。",
+      "url": "https://github.com/Chuanye-0v0/MaaUma-Base",
+      "type": "GameTools",
+      "support": [
+        "beta-win-x64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "dotnet10",
+      "name": ".NET Desktop Runtime 10",
+      "desc": ".NET 桌面运行时使用户能够运行现有 Windows 桌面应用程序。",
+      "url": "https://dotnet.microsoft.com/en-us/download/dotnet/10.0",
+      "type": "Dependencies",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaFramework",
+      "name": "MaaFramework",
+      "desc": "基于图像识别的自动化黑盒测试框架 | An automation black-box testing framework based on image recognition",
+      "url": "https://github.com/MaaXYZ/MaaFramework",
+      "type": "Dependencies",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64",
+        "alpha-windows-x64",
+        "alpha-macos-arm64",
+        "alpha-macos-x64",
+        "alpha-linux-x64",
+        "alpha-linux-arm64"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MaaCommonAssets",
+      "name": "MaaCommonAssets",
+      "desc": "MaaFramework 通用资源",
+      "url": "https://github.com/MaaXYZ/MaaCommonAssets",
+      "type": "Dependencies",
+      "support": [
+        "stable-any-any"
+      ],
+      "download": true
+    },
+    {
+      "rid": "MFAAvalonia",
+      "name": "MFAAvalonia",
+      "desc": "基于 Avalonia 的 MAAFramework 通用 GUI 项目 | A universal GUI project for MAAFramework based on Avalonia",
+      "url": "https://github.com/MaaXYZ/MFAAvalonia",
+      "type": "Dependencies",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": false
+    },
+    {
+      "rid": "MFW-PyQt6",
+      "name": "MFW-PyQt6",
+      "desc": "一个基于PyQt6的MAAFramework图形化操作界面",
+      "url": "https://github.com/overflow65537/MFW-PyQt6",
+      "type": "Dependencies",
+      "support": [
+        "stable-windows-x64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64",
+        "stable-linux-arm64",
+        "beta-windows-x64",
+        "beta-macos-arm64",
+        "beta-macos-x64",
+        "beta-linux-x64",
+        "beta-linux-arm64"
+      ],
+      "download": false
+    },
+    {
+      "rid": "MXU",
+      "name": "MXU",
+      "desc": "MaaFramework Next UI. 基于 Tauri 2 + React 的轻量级跨平台通用 GUI",
+      "url": "https://github.com/MaaXYZ/MXU",
+      "type": "Dependencies",
+      "support": [
+        "stable-windows-x64",
+        "stable-windows-arm64",
+        "stable-macos-arm64",
+        "stable-macos-x64",
+        "stable-linux-x64"
+      ],
+      "download": false
+    }
+  ]
+}

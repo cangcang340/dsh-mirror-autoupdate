@@ -1,0 +1,25 @@
+{
+  "name": "dsh-mirror-autoupdate-catalog",
+  "url": "https://github.com/cangcang340/dsh-mirror-autoupdate",
+  "source": "https://github.com/cangcang340/dsh-mirror-autoupdate",
+  "updated": "2026-12-28",
+  "count": 1,
+  "categories": {
+    "tools": {
+      "en": "Tools & Capabilities",
+      "zh": "工具与能力"
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-mirror-autoupdate",
+      "url": "https://github.com/cangcang340/dsh-mirror-autoupdate",
+      "category": "tools",
+      "npm": "dsh-mirror-autoupdate",
+      "description": {
+        "en": "Track MirrorChyan app updates inside DSH: reminders, SHA-256 verified downloads, and config-preserving installs with full snapshots and rollback. Falls back to resumable GitHub Releases downloads when no MirrorChyan CDK is available.",
+        "zh": "在 DSH 内追踪 Mirror 酱应用更新：提醒、SHA-256 校验下载、完整备份与配置保留的安全安装与回滚。未购买或已过期的 Mirror 酱 CDK 会自动回退到 GitHub Releases 断点续传下载。"
+      }
+    }
+  ]
+}

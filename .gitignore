@@ -1,0 +1,8 @@
+node_modules/
+.smoke/
+.verify/
+.verify-real/
+.verify-install-target/
+*.part
+*.log
+.DS_Store

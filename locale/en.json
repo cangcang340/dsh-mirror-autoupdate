@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MirrorChyan App Updater",
+    "description": "Track updates from the MirrorChyan app catalog, with in-DSH reminders, SHA-256 verified downloads, and config-preserving installs backed by full snapshots and rollback. It scans this machine for already installed catalog apps, supports fuzzy search by game name, lets you tick which ones to track in a checkbox table (a first install needs a chosen target folder), and can locate a missed app by searching a path you provide for similar names. Reminder method, cap and repeat count are configurable. A missing or expired MirrorChyan CDK raises a reminder and falls back to resumable GitHub Releases downloads. Reminders stay in the UI bubble and are never sent to a session by default. Exposes mirror_updater_* tools; the CDK and an optional GitHub token are stored in DSH credentials.",
+    "detail": "docs/DETAIL.md"
+  }
+}

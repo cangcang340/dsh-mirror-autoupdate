@@ -1,0 +1,20 @@
+- insert:
+    - id: mirrorchyan-updater
+      name: 'dsh-mirror-autoupdate'
+      config:
+        sourceUrl: 'https://mirrorchyan.com/zh/projects?source=maaplus-download'
+        checkIntervalMinutes: 60
+        defaultChannel: stable
+        backupMode: full
+        autoDownload: false
+        autoInstall: false
+        maxReleaseNoteChars: 900
+        sessionNotice: 'off'
+        notifyMethod: bubble
+        notifyScope: initiator
+        maxPendingReminders: 20
+        maxNotifyTimes: 30
+        renotifyHours: 24
+        githubFallback: true
+        downloadRetries: 6
+        stallTimeoutMs: 45000
